@@ -14,7 +14,7 @@
 
 Halo! Saya **Tama** (dikenal di GitHub sebagai **TamaGho**), seorang pelajar di **SMK NEGERI 1 PEMALANG JURUSAN REKAYASA PERANGKAT LUNAK** yang antusias mendalami dunia pemrograman dan rekayasa perangkat lunak. 
 
-Saya aktif mengembangkan aplikasi berbasis web, program desktop, serta bereksperimen dengan modul mikrokontroler hardware. Sehari-hari saya menikmati alur kerja efisien dan minimalis di lingkungan Linux (**Arch Linux + Hyprland**).
+Saya aktif mengembangkan aplikasi berbasis web, program desktop, serta bereksperimen dengan modul mikrokontroler hardware.
 
 ---
 
