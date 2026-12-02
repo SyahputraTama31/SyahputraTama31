@@ -4,7 +4,7 @@
 
   <!-- Animated Typing SVG -->
   <a href="https://github.com/SyahputraTama31">
-    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=19&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=500&height=42&lines=Pelajar+%26+Aspiring+Developer;Web+Development+%7C+Desktop+%7C+Hardware;Arch+Linux+%2B+Hyprland+Daily+Driver" alt="Peran dan Keahlian Tama" />
+    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=19&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=500&height=42&lines=Pelajar+%26+Aspiring+Developer;Web+Development+%7C+Desktop+%7C+Hardware" alt="Peran dan Keahlian Tama" />
   </a>
 </div>
 
